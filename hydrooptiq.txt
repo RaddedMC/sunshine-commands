@@ -1,0 +1,7 @@
+ON:
+- sh -c " kscreen-doctor output.HDMI-A-1.enable; kscreen-doctor output.DP-1.disable; kscreen-doctor output.HDMI-A-1.mode.${SUNSHINE_CLIENT_WIDTH}x${SUNSHINE_CLIENT_HEIGHT}@60; kscreen-doctor output.HDMI-A-1.primary; kscreen-doctor output.DP-2.mode.1280x720@60 "
+- mv ~/.config/lsfg-vk/conf.toml ~/.config/lsfg-vk/conf.toml.disabled
+
+OFF:
+- sh -c " kscreen-doctor output.DP-2.primary; kscreen-doctor output.DP-2.mode.3440x1440@180; kscreen-doctor output.DP-1.enable; kscreen-doctor output.HDMI-A-1.disable "
+- mv ~/.config/lsfg-vk/conf.toml.disabled ~/.config/lsfg-vk/conf.toml
